@@ -338,3 +338,140 @@
     transform: translate(0, 0) rotate(0deg) scale(1);
   }
 }
+
+/* Progressive gradient color space tokens (Modern Web Guidance fallback pattern) */
+:root {
+  --in-oklab: ;
+  --in-oklch: ;
+}
+
+@supports (background: linear-gradient(in oklab, white, black)) {
+  :root {
+    --in-oklab: in oklab;
+    --in-oklch: in oklch;
+  }
+}
+
+/* Sunny Summer Fuchsia Dashboard Theme */
+.dashboard-summer {
+  position: relative;
+  isolation: isolate;
+  border-radius: 2rem;
+  padding: 0.25rem;
+  background:
+    radial-gradient(640px circle at 92% 4%, rgba(217, 70, 239, 0.22), transparent 62%),
+    radial-gradient(520px circle at 8% 18%, rgba(244, 114, 182, 0.2), transparent 58%),
+    radial-gradient(700px circle at 50% 100%, rgba(20, 184, 166, 0.12), transparent 65%);
+}
+
+.dark .dashboard-summer {
+  background:
+    radial-gradient(640px circle at 92% 4%, rgba(217, 70, 239, 0.24), transparent 62%),
+    radial-gradient(520px circle at 8% 18%, rgba(236, 72, 153, 0.18), transparent 58%),
+    radial-gradient(700px circle at 50% 100%, rgba(45, 212, 191, 0.1), transparent 65%);
+}
+
+.summer-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.75rem;
+  border: 1px solid #f0abfc;
+  background:
+    radial-gradient(280px circle at 94% 16%, rgba(244, 114, 182, 0.38), transparent 70%),
+    linear-gradient(135deg var(--in-oklab), #fdf4ff 0%, #fae8ff 48%, #f5d0fe 100%);
+  box-shadow: 0 20px 44px -24px rgba(192, 38, 211, 0.42);
+}
+
+.dark .summer-hero {
+  border-color: rgba(232, 121, 249, 0.44);
+  background:
+    radial-gradient(300px circle at 94% 16%, rgba(236, 72, 153, 0.28), transparent 70%),
+    linear-gradient(135deg var(--in-oklab), #2a072d 0%, #4a044e 52%, #701a75 100%);
+  box-shadow: 0 22px 46px -22px rgba(217, 70, 239, 0.44);
+}
+
+.summer-card {
+  border-radius: 1.75rem;
+  border: 1px solid #f5d0fe;
+  background: linear-gradient(165deg var(--in-oklab), #fef9ff 0%, #fbeeff 100%);
+  box-shadow: 0 12px 30px -18px rgba(192, 38, 211, 0.24);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.summer-card:hover {
+  transform: translateY(-2px);
+  border-color: #e879f9;
+  box-shadow: 0 18px 36px -18px rgba(192, 38, 211, 0.34);
+}
+
+.dark .summer-card {
+  border-color: rgba(232, 121, 249, 0.28);
+  background: linear-gradient(165deg var(--in-oklab), rgba(42, 10, 48, 0.94) 0%, rgba(24, 6, 28, 0.98) 100%);
+  box-shadow: 0 14px 32px -18px rgba(217, 70, 239, 0.28);
+}
+
+.dark .summer-card:hover {
+  border-color: rgba(232, 121, 249, 0.56);
+  box-shadow: 0 20px 38px -18px rgba(217, 70, 239, 0.4);
+}
+
+.summer-featured-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.75rem;
+  border: 1px solid rgba(245, 208, 254, 0.65);
+  color: #ffffff;
+  background:
+    radial-gradient(220px circle at 92% 14%, rgba(249, 168, 212, 0.32), transparent 68%),
+    linear-gradient(135deg var(--in-oklab), #701a75 0%, #a21caf 54%, #be185d 100%);
+  box-shadow: 0 20px 40px -18px rgba(162, 28, 175, 0.56);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.summer-featured-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 44px -18px rgba(162, 28, 175, 0.66);
+}
+
+@supports (corner-shape: squircle) {
+  .summer-hero,
+  .summer-card,
+  .summer-featured-card {
+    corner-shape: squircle;
+  }
+}
+
+.summer-sun-spin {
+  animation: summer-spin 22s linear infinite;
+}
+
+@keyframes summer-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .summer-sun-spin {
+    animation: none;
+  }
+  .summer-card,
+  .summer-featured-card {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .dashboard-summer,
+  .summer-hero,
+  .summer-card,
+  .summer-featured-card {
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+    box-shadow: none;
+  }
+}
