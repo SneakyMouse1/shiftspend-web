@@ -1,0 +1,26 @@
+# Dependencies & build outputs
+node_modules
+dist
+dist-ssr
+
+# Git & editor files
+.git
+.gitignore
+.vscode
+.idea
+.DS_Store
+
+# Environment files (prevent local dev env from leaking into image)
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs & docs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+README.md
+vercel.json
