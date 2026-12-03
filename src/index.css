@@ -352,22 +352,22 @@
   }
 }
 
-/* Sunny Beach-Summer Orange Dashboard Theme */
+/* Sunny Summer Fuchsia Dashboard Theme */
 .dashboard-summer {
   position: relative;
   isolation: isolate;
   border-radius: 2rem;
   padding: 0.25rem;
   background:
-    radial-gradient(640px circle at 92% 4%, rgba(251, 146, 60, 0.24), transparent 62%),
-    radial-gradient(520px circle at 8% 18%, rgba(251, 191, 36, 0.2), transparent 58%),
+    radial-gradient(640px circle at 92% 4%, rgba(217, 70, 239, 0.22), transparent 62%),
+    radial-gradient(520px circle at 8% 18%, rgba(244, 114, 182, 0.2), transparent 58%),
     radial-gradient(700px circle at 50% 100%, rgba(20, 184, 166, 0.12), transparent 65%);
 }
 
 .dark .dashboard-summer {
   background:
-    radial-gradient(640px circle at 92% 4%, rgba(249, 115, 22, 0.22), transparent 62%),
-    radial-gradient(520px circle at 8% 18%, rgba(245, 158, 11, 0.16), transparent 58%),
+    radial-gradient(640px circle at 92% 4%, rgba(217, 70, 239, 0.24), transparent 62%),
+    radial-gradient(520px circle at 8% 18%, rgba(236, 72, 153, 0.18), transparent 58%),
     radial-gradient(700px circle at 50% 100%, rgba(45, 212, 191, 0.1), transparent 65%);
 }
 
@@ -375,62 +375,62 @@
   position: relative;
   overflow: hidden;
   border-radius: 1.75rem;
-  border: 1px solid #fdba74;
+  border: 1px solid #f0abfc;
   background:
-    radial-gradient(280px circle at 94% 16%, rgba(251, 191, 36, 0.45), transparent 70%),
-    linear-gradient(135deg var(--in-oklab), #fff7ed 0%, #ffedd5 48%, #fed7aa 100%);
-  box-shadow: 0 20px 44px -24px rgba(234, 88, 12, 0.45);
+    radial-gradient(280px circle at 94% 16%, rgba(244, 114, 182, 0.38), transparent 70%),
+    linear-gradient(135deg var(--in-oklab), #fdf4ff 0%, #fae8ff 48%, #f5d0fe 100%);
+  box-shadow: 0 20px 44px -24px rgba(192, 38, 211, 0.42);
 }
 
 .dark .summer-hero {
-  border-color: rgba(251, 146, 60, 0.42);
+  border-color: rgba(232, 121, 249, 0.44);
   background:
-    radial-gradient(300px circle at 94% 16%, rgba(245, 158, 11, 0.28), transparent 70%),
-    linear-gradient(135deg var(--in-oklab), #2a1207 0%, #431807 52%, #7c2d12 100%);
-  box-shadow: 0 22px 46px -22px rgba(249, 115, 22, 0.42);
+    radial-gradient(300px circle at 94% 16%, rgba(236, 72, 153, 0.28), transparent 70%),
+    linear-gradient(135deg var(--in-oklab), #2a072d 0%, #4a044e 52%, #701a75 100%);
+  box-shadow: 0 22px 46px -22px rgba(217, 70, 239, 0.44);
 }
 
 .summer-card {
   border-radius: 1.75rem;
-  border: 1px solid #fed7aa;
-  background: linear-gradient(165deg var(--in-oklab), #fffaf3 0%, #fff2e0 100%);
-  box-shadow: 0 12px 30px -18px rgba(234, 88, 12, 0.26);
+  border: 1px solid #f5d0fe;
+  background: linear-gradient(165deg var(--in-oklab), #fef9ff 0%, #fbeeff 100%);
+  box-shadow: 0 12px 30px -18px rgba(192, 38, 211, 0.24);
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .summer-card:hover {
   transform: translateY(-2px);
-  border-color: #fb923c;
-  box-shadow: 0 18px 36px -18px rgba(234, 88, 12, 0.34);
+  border-color: #e879f9;
+  box-shadow: 0 18px 36px -18px rgba(192, 38, 211, 0.34);
 }
 
 .dark .summer-card {
-  border-color: rgba(251, 146, 60, 0.28);
-  background: linear-gradient(165deg var(--in-oklab), rgba(45, 22, 10, 0.94) 0%, rgba(26, 14, 8, 0.98) 100%);
-  box-shadow: 0 14px 32px -18px rgba(249, 115, 22, 0.28);
+  border-color: rgba(232, 121, 249, 0.28);
+  background: linear-gradient(165deg var(--in-oklab), rgba(42, 10, 48, 0.94) 0%, rgba(24, 6, 28, 0.98) 100%);
+  box-shadow: 0 14px 32px -18px rgba(217, 70, 239, 0.28);
 }
 
 .dark .summer-card:hover {
-  border-color: rgba(251, 146, 60, 0.55);
-  box-shadow: 0 20px 38px -18px rgba(249, 115, 22, 0.38);
+  border-color: rgba(232, 121, 249, 0.56);
+  box-shadow: 0 20px 38px -18px rgba(217, 70, 239, 0.4);
 }
 
 .summer-featured-card {
   position: relative;
   overflow: hidden;
   border-radius: 1.75rem;
-  border: 1px solid rgba(254, 215, 170, 0.65);
+  border: 1px solid rgba(245, 208, 254, 0.65);
   color: #ffffff;
   background:
-    radial-gradient(220px circle at 92% 14%, rgba(253, 224, 71, 0.32), transparent 68%),
-    linear-gradient(135deg var(--in-oklab), #9a3412 0%, #c2410c 54%, #b45309 100%);
-  box-shadow: 0 20px 40px -18px rgba(194, 65, 12, 0.55);
+    radial-gradient(220px circle at 92% 14%, rgba(249, 168, 212, 0.32), transparent 68%),
+    linear-gradient(135deg var(--in-oklab), #701a75 0%, #a21caf 54%, #be185d 100%);
+  box-shadow: 0 20px 40px -18px rgba(162, 28, 175, 0.56);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .summer-featured-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 24px 44px -18px rgba(194, 65, 12, 0.65);
+  box-shadow: 0 24px 44px -18px rgba(162, 28, 175, 0.66);
 }
 
 @supports (corner-shape: squircle) {
